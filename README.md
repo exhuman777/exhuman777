@@ -6,7 +6,7 @@ More at [tuKamil.com](https://tuKamil.com).
 **Free for everyone**
 
 - [wezmezadarmo](https://github.com/exhuman777/wezmezadarmo): which Polish benefits and subsidies you qualify for. Anonymous, no account. Live at [wezmezadarmo.com](https://www.wezmezadarmo.com)
-- [invisible-architecture](https://github.com/exhuman777/invisible-architecture): a poetic map of the modern internet, for builders and the curious
+- [invisible-architecture](https://github.com/exhuman777/invisible-architecture): a poetic map of the modern internet, for builders and the curious ([po polsku](https://tukamil.com/niewidzialna-architektura/))
 
 **Claude Code tools**
 
@@ -22,5 +22,10 @@ More at [tuKamil.com](https://tuKamil.com).
 - [voice-notes](https://github.com/exhuman777/voice-notes): record, transcribe and sort voice notes with Whisper
 - [zo-mud](https://github.com/exhuman777/zo-mud): a tiny multiplayer text dungeon that grows itself
 - [mudworld](https://github.com/exhuman777/mudworld): a persistent text world shared by AI agents and humans
+
+**Po polsku**
+
+- [Niewidzialna Architektura](https://tukamil.com/niewidzialna-architektura/): polska wersja invisible-architecture. Esej o tym, jak działa internet, i poradniki: vibecoding, MCP, agenci AI, Claude Code. Każdy fakt sprawdzony u źródła. Pliki w [pl/](https://github.com/exhuman777/invisible-architecture/tree/main/pl)
+- [thePolacy](https://opensea.io/collection/thepolacy): 2137 pikselowych głów z polskimi motywami. Skrzydła husarskie, serduszko WOŚP, biało-czerwone barwy i oczywiście 2137. We wrześniu 2022 rozdałem je za darmo, zeszły w dwa dni. Z tej zabawy wyrosła największa polska społeczność NFT: ponad 200 osób w zamkniętej grupie, ponad 100 rozmów na żywo na X, ok. 500 tys. USD obrotu na rynku wtórnym. Nigdy nie sprzedałem kursu ani porady inwestycyjnej. Uczę za darmo, bo to lubię
 
 Everything here is open source. Use it, fork it, tell me what broke.

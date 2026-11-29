@@ -1,7 +1,19 @@
+```text
+   __        __ __                _ __
+  / /___  __/ //_/___ _____ ___  (_) /
+ / __/ / / / ,< / __ `/ __ `__ \/ / / 
+/ /_/ /_/ / /| / /_/ / / / / / / / /  
+\__/\__,_/_/ |_\__,_/_/ /_/ /_/_/_/
+```
+
 ### Hi, I'm Kamil 👋
 
 I build AI tools for people and small businesses in Poland, and I give some of them away.
 More at [tuKamil.com](https://tuKamil.com).
+
+**Agencja asystentów AI**
+
+Ludzie słyszą „asystent AI” i nie wiedzą, co on właściwie umie zrobić w ich firmie. Dlatego założyłem agencję pracy asystentów AI. Ustawiam asystenta na każdym stanowisku: zna ofertę, dokumenty i styl firmy, przygotowuje oferty, umowy, maile i zestawienia, a człowiek tylko sprawdza i wysyła. Wdrażam na miejscu, szczegóły na [tukamil.com/wdrozenie-ai](https://tukamil.com/wdrozenie-ai/).
 
 **Free for everyone**
 
